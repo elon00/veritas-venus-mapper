@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms veritas_venus_mapper_reentrancy_blocked
+#print axioms veritas_venus_mapper_underpaid_rejected
+#print axioms veritas_venus_mapper_zero_owner_rejected
+#print axioms veritas_venus_mapper_mint_preserves_cap
+#print axioms veritas_venus_mapper_mint_conserves_supply_diff
+end LeanVerify
